@@ -5,8 +5,6 @@ dist
 .vimrc
 tags
 ctags_exclude
-.env
-.env.*
 test/*.gs
 elm-stuff
 .parcel-cache
@@ -30,6 +28,9 @@ theme/Theme
 elm.json
 !codegen/elm.json
 .idea
-.vscode/
 test_addresses.txt
 .claude/*.local.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
